@@ -1,0 +1,7 @@
+# Exact versions used for the fresh run reported in README.md
+# (Python 3.13.14, Windows 11, one NVIDIA RTX 5090, CUDA 13.0 build of PyTorch).
+# Install the CUDA build of torch that matches your driver; the code also runs on CPU (slowly).
+numpy==2.5.4
+scipy==1.18.1
+torch==2.14.1
+matplotlib==3.11.2

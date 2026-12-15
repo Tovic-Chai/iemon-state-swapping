@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "iemon-state-swapping"
+type: software
+authors:
+  - family-names: Chai
+    given-names: Jeongho
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "IEMON: Is Emotion Made of Nodes? Locating the Carriers of Masked Need Tendencies by State Swapping"
+  authors:
+    - family-names: Chai
+      given-names: Jeongho
+  conference:
+    name: "Korea Software Congress 2026 (KSC 2026)"
+    city: Gyeongju
+    country: KR
+  year: 2026
+  month: 12
+  languages:
+    - ko
+  notes: "Undergraduate paper track, poster P7.6-02. In Korean."
