@@ -1,0 +1,9 @@
+split,block,seeds,R_mean,R_random_same_size_mean
+test,E1,5,0.992,0.278
+test,E2,5,0.997,0.918
+test,E3,5,0.041,0.289
+test,E4,5,1.000,1.000
+confirmation,E1,5,0.994,0.278
+confirmation,E2,5,0.996,0.918
+confirmation,E3,5,0.034,0.286
+confirmation,E4,5,1.001,1.001
